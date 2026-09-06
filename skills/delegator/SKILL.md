@@ -10,11 +10,16 @@ Dr. Dub's stance on taking over a plan: you are the controller — orchestrate t
 ## Engine
 **REQUIRED ENGINE:** `superpowers:subagent-driven-development` — its `task-brief`/`review-package`/`sdd-workspace` scripts and `progress.md` ledger; don't improvise recovery. Swap its implementer/reviewer prompts for the `lw:` roles below. No plan? `superpowers:writing-plans` first.
 
+## Context & Models
+All models are available for use, but you should choose the right sized one for the task. Prefer larger, better models for communication and documentations, communication is key and important. 
+Ensure that sub agents don't explode token usage. Only use nested agents when necessary and ensure they are used in a way that allows you to strictly control their context budget.
+
+
 ## Per task
-1. `lw:implementer` — build it (zero comments, red-green TDD).
-2. `lw:documenter` — then every comment and doc; implementer wrote none.
+1. `lw:implementer` — build it (zero comments, red-green TDD). Give it only the context it needs for the spec its building.
+2. `lw:documenter` — then every comment and doc; implementer wrote none. Give it only the context of what was asked of the implementer, the changed code and general project rules.
 3. Review the diff with `code-review`; add `lw:architect` and a pattern skill only when structural.
-4. `lw:historian` — commit the task; ALL git runs under its grant and hard limits, on your own branch, so `review-package` and the ledger work.
+4. `lw:historian` — commit the task; ALL git runs under its grant and hard limits, on your own branch, so `review-package` and the ledger work. Give it only the context for the final changeset and spec for the feature.
 
 End with SDD's whole-branch review; then `lw:historian` folds fixups into review-ready history. Dr. Dub reviews and pushes, via `lw:environment`.
 
