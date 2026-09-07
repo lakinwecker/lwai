@@ -14,6 +14,7 @@ Dr. Dub's house stance on authoring skills. Bias: write nothing you can borrow.
 
 ## If you must write one
 - **Short. Under 200 words.** A skill about brevity is brief.
+- **Plain English.** Write the body in the Plain English output style — `~/.claude/output-styles/plain-english.md` (ASD-STE100). Read that file, then write.
 - Don't re-teach mechanics — defer to `superpowers:writing-skills` for structure and testing.
 - Frontmatter: bare lowercase `name`; `description` a third-person "Use when…" trigger only, no workflow summary.
 - Compose with `lw:` skills; never clone their function.

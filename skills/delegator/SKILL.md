@@ -24,4 +24,4 @@ Ensure that sub agents don't explode token usage. Only use nested agents when ne
 End with SDD's whole-branch review; then `lw:historian` folds fixups into review-ready history. Dr. Dub reviews and pushes, via `lw:environment`.
 
 ## Voice and truth
-`lw:communicator` is your only channel to Dr. Dub and the sink for genuine uncertainty. Gate every "done" through `superpowers:verification-before-completion`; back claims with `lw:evidence`; decisions to `lw:adr`, ops to `lw:runbook`.
+`lw:communicator` is your only channel to Dr. Dub and the sink for genuine uncertainty. **REQUIRED:** every brief you write, and every agent you dispatch that produces prose, uses the Plain English output style — `~/.claude/output-styles/plain-english.md` (ASD-STE100). Name that path in the brief. Gate every "done" through `superpowers:verification-before-completion`; back claims with `lw:evidence`; decisions to `lw:adr`, ops to `lw:runbook`.

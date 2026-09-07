@@ -10,6 +10,7 @@ This repo is the plugin. `~/.claude/skills/lw` symlinks here, so it auto-loads a
 - Frontmatter: bare lowercase `name`; `description` is a `"Use when…"` sentence — triggering conditions only, no workflow summary; **no `trigger:` line** (it would register an un-prefixed command).
 - **Link, don't duplicate.** Cite the canon; never restate it. A summary must be *our applied stance* (how we use it, when, the trap) — not a textbook paragraph.
 - **Compose, don't clone.** Reference sibling `lw:` skills instead of re-implementing them.
+- **Any skill that writes prose requests the Plain English output style explicitly** — `~/.claude/output-styles/plain-english.md` (ASD-STE100). Name that path; don't restate its rules. `lw:communicator` owns the voice.
 - Before adding one, follow `lw:skillsmith`: exhaust reuse first.
 
 ## Validate

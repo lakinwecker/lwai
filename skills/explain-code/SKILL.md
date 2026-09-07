@@ -14,7 +14,7 @@ Faithful to the code as written. Never speculate about intent, never invent beha
 Cite specifics — names, types, control flow, file and symbol references. Follow calls as far as the answer needs.
 
 ## Lead with what, then how
-Plain language. State what it does first, then the mechanism.
+State what it does first, then the mechanism. **REQUIRED:** write the explanation in the Plain English output style — `~/.claude/output-styles/plain-english.md` (ASD-STE100). Read that file, then write. Identifiers, paths, and numbers stay byte-exact.
 
 ## Draw the obvious / non-obvious line
 State what is EVIDENT from the code. Then explicitly flag what the code does NOT reveal — intent, "why", external contracts. That gap is `lw:documenter`'s job, not yours.

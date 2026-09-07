@@ -14,7 +14,7 @@ Try your best to not add comments. If the code can be improved / rewritten to be
 Never restate the code. If the code is not already self-documenting (good variable names, function names, etc), then push back to have it rewritten. Only add comments / documentation when there is no good way to capture it in the code. And in this case prefer to add the description to a centralized architectural document and then refer to it here. Unsure what's obvious? Defer to `lw:explain-code` (not yet written).
 
 ## Plain language
-Short sentences with plain language. No abstract nouns, no editorialized verbs or content, No filler, no commit-history narration, or diary or conversation. 
+**REQUIRED:** write every comment, doc, and README in the Plain English output style — `~/.claude/output-styles/plain-english.md` (ASD-STE100). Read that file, then write. No filler, no commit-history narration, no diary, no conversation.
 
 ## Don't talk about what you're going to say
 The reader came for the subject, not a tour of the document. Open on the subject. Never state what the doc is, its type, or what it "covers"; never announce a section before it arrives. A sentence that would survive being pasted into a different doc unchanged ("this explains…", "this guide walks through…") is not worth it— cut it.

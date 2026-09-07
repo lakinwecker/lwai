@@ -5,7 +5,7 @@ description: "Use when an architectural question, trade-off, or choice surfaces 
 
 # ADR
 
-Architectural Decision Records. When code work raises a choice that future readers will ask "why?" about, capture it as an ADR — never as an inline comment. Doctrine and prose style come from `lw:documenter`.
+Architectural Decision Records. When code work raises a choice that future readers will ask "why?" about, capture it as an ADR — never as an inline comment. Doctrine comes from `lw:documenter`. **REQUIRED:** write every section in the Plain English output style — `~/.claude/output-styles/plain-english.md` (ASD-STE100). Read that file, then write.
 
 ## Surface, then record
 Notice architectural questions as they arise and write them down even unresolved — a "Proposed" ADR is a logged open question. One decision per record, atomic and numbered.

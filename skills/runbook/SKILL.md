@@ -5,10 +5,12 @@ description: "Use when documenting how to operate, diagnose, or recover a system
 
 # Runbook
 
-Operational procedures: what an on-call human does when something breaks or needs running. Prose style and link discipline come from `lw:documenter`.
+Operational procedures: what an on-call human does when something breaks or needs running. Link discipline comes from `lw:documenter`.
 
 ## Write for the 3am reader
-Tired, paged, no context. Plain imperative steps, copy-pasteable commands, exact paths. State the goal in one line, then the steps in order.
+**REQUIRED:** write every runbook in the Plain English output style — `~/.claude/output-styles/plain-english.md` (ASD-STE100). Read that file, then write. It was built for a tired mechanic at 3am, which is your reader.
+
+Plain imperative steps, copy-pasteable commands, exact paths. Put the condition before the command. State the goal in one line, then the steps in order.
 
 ## Structure
 Short markdown per scenario:
