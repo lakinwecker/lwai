@@ -20,4 +20,4 @@ Short markdown per scenario:
 - **Rollback / escalate** — how to undo, and who to wake if it fails.
 
 ## Link from the failure site
-The code path that emits an error LINKS to the exact runbook section handling it — `// NOTE:` or a typed error message carrying the doc path. One place describes the recovery; everything else points to it. Keep runbooks current; a wrong runbook is worse than none. Keep them with operational docs (e.g. `docs/runbooks/`).
+The code path that emits an error LINKS to the exact runbook section handling it — through the error message or a typed error carrying the doc path, never a comment. One place describes the recovery; everything else points to it. A link that only a comment could carry is a `lw:comment-desires` record. Keep runbooks current; a wrong runbook is worse than none. Keep them with operational docs (e.g. `docs/runbooks/`).

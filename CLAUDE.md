@@ -11,10 +11,11 @@ This repo is the plugin. `~/.claude/skills/lw` symlinks here, so it auto-loads a
 - **Link, don't duplicate.** Cite the canon; never restate it. A summary must be *our applied stance* (how we use it, when, the trap) — not a textbook paragraph.
 - **Compose, don't clone.** Reference sibling `lw:` skills instead of re-implementing them.
 - **Any skill that writes prose requests the Plain English output style explicitly** — `~/.claude/output-styles/plain-english.md` (ASD-STE100). Name that path; don't restate its rules. `lw:communicator` owns the voice.
+- **No skill may let an agent write or edit a code comment.** Zero, in every language, including doc comments and docstrings. A skill that touches code says so and routes the want to `lw:comment-desires`. Only machine directives (shebangs, license headers, `# noqa`-style pragmas) are exempt — they are code.
 - Before adding one, follow `lw:skillsmith`: exhaust reuse first.
 
 ## Validate
 `claude plugin validate ~/.claude/skills/lw` — must pass before reload.
 
 ## The suite
-communicator · skillsmith · delegator · environment · evidence · implementer · documenter · historian · adr · runbook · explain-code · architect · solid · hexagonal · unidirectional-data-flow · cqrs · screaming-architecture
+communicator · skillsmith · delegator · environment · evidence · implementer · documenter · comment-desires · historian · adr · runbook · explain-code · architect · solid · hexagonal · unidirectional-data-flow · cqrs · screaming-architecture

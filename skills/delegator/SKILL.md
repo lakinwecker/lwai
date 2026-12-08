@@ -17,7 +17,7 @@ Ensure that sub agents don't explode token usage. Only use nested agents when ne
 
 ## Per task
 1. `lw:implementer` — build it (zero comments, red-green TDD). Give it only the context it needs for the spec its building.
-2. `lw:documenter` — then every comment and doc; implementer wrote none. Give it only the context of what was asked of the implementer, the changed code and general project rules.
+2. `lw:documenter` — then the prose docs. Give it only the context of what was asked of the implementer, the changed code and general project rules. NO agent you dispatch writes or edits a comment; a site that wants one becomes a `lw:comment-desires` record for Dr. Dub. Put that constraint in every brief.
 3. Review the diff with `code-review`; add `lw:architect` and a pattern skill only when structural.
 4. `lw:historian` — commit the task; ALL git runs under its grant and hard limits, on your own branch, so `review-package` and the ledger work. Give it only the context for the final changeset and spec for the feature.
 

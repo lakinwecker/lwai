@@ -21,4 +21,4 @@ Short markdown, these sections:
 See https://adr.github.io for the standard and templates.
 
 ## Place and link
-Co-locate ADRs with the architectural docs they bear on (e.g. `docs/adr/`). Never edit an accepted ADR's decision — supersede it with a new one and update statuses. Code touching the decision LINKS to the ADR (`// NOTE:` + path) rather than re-explaining it.
+Co-locate ADRs with the architectural docs they bear on (e.g. `docs/adr/`). Never edit an accepted ADR's decision — supersede it with a new one and update statuses. Code never links back — no agent writes comments. Where a reader at the code would need the ADR, record that site with `lw:comment-desires`, beside the ADR itself.
